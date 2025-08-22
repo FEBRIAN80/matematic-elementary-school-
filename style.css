@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Baloo+2:wght@400;700&display=swap');
+
+:root {
+    --font-primary: 'Fredoka One', cursive;
+    --font-secondary: 'Baloo 2', cursive;
+
+    /* Vibrant & Fun Color Palette */
+    --color-blue: #3498db;      /* Sky Blue */
+    --color-green: #2ecc71;     /* Emerald Green */
+    --color-yellow: #f1c40f;    /* Sunflower Yellow */
+    --color-orange: #e67e22;    /* Carrot Orange */
+    --color-red: #e74c3c;        /* Alizarin Red */
+    --color-purple: #9b59b6;    /* Amethyst Purple */
+    --color-bg: #f7f9fb;         /* Light Creamy White */
+    --color-text: #444;
+    --color-white: #ffffff;
+
+    --shadow-light: rgba(0, 0, 0, 0.05);
+    --shadow-strong: rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-secondary);
+    font-size: 18px; /* Larger base font size */
+    line-height: 1.8;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); /* Subtle background pattern */
+}
+
+/* --- Header & Bubbly Navbar --- */
+header {
+    background: var(--color-white);
+    box-shadow: 0 4px 10px var(--shadow-light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 5px solid var(--color-yellow);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: var(--font-primary);
+    font-size: 2.2rem; /* Bigger logo */
+    color: var(--color-blue);
+    text-shadow: 2px 2px var(--color-yellow);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    font-family: var(--font-primary);
+    font-size: 1.3rem;
+    color: var(--color-text);
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px; /* Bubbly buttons */
+    background-color: var(--color-white);
+    border: 3px solid var(--color-green);
+    transition: transform 0.2s ease, background-color 0.3s, box-shadow 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--color-white);
+    background-color: var(--color-green);
+    transform: translateY(-5px) scale(1.05); /* Bouncy effect */
+    box-shadow: 0 6px 12px var(--shadow-strong);
+}
+
+/* --- Playful Burger Menu --- */
+.burger {
+    display: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.burger div {
+    width: 35px; /* Thicker lines */
+    height: 5px; /* Thicker lines */
+    background-color: var(--color-orange);
+    margin: 6px 0;
+    border-radius: 3px;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* --- Main Content with Fun Sections --- */
+main {
+    padding: 1rem;
+    max-width: 960px;
+    margin: 1.5rem auto;
+}
+
+section {
+    background: var(--color-white);
+    margin-bottom: 2.5rem;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px var(--shadow-light);
+    border: 4px dashed;
+    scroll-margin-top: 90px;
+}
+
+/* Assigning different border colors to sections */
+#bangun-ruang { border-color: var(--color-purple); }
+#bangun-datar { border-color: var(--color-orange); }
+#operasi-dasar { border-color: var(--color-red); }
+#kalkulator { border-color: var(--color-blue); }
+
+h2 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem; 
+    text-align: center;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+}
+
+/* Assigning different colors to headings */
+#bangun-ruang h2 { color: var(--color-purple); }
+#bangun-datar h2 { color: var(--color-orange); }
+#operasi-dasar h2 { color: var(--color-red); }
+#kalkulator h2 { color: var(--color-blue); }
+
+h3 {
+    font-family: var(--font-primary);
+    font-size: 2rem;
+    color: var(--color-white);
+    margin: 1.5rem 0 1rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 12px;
+    display: inline-block;
+    transform: rotate(-2deg); /* Tilted effect */
+}
+
+#bangun-ruang h3 { background-color: var(--color-purple); }
+#bangun-datar h3 { background-color: var(--color-orange); }
+#operasi-dasar h3 { background-color: var(--color-red); }
+
+.formula, .example {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 12px;
+    font-size: 1.2em;
+    box-shadow: 0 4px 8px var(--shadow-light);
+}
+
+.formula {
+    background-color: #eaf2f8;
+    border: 3px solid var(--color-blue);
+    color: #2c3e50;
+    font-family: 'Baloo 2', cursive;
+}
+
+.example {
+    background-color: #fef9e7;
+    border: 3px solid var(--color-yellow);
+    color: #795548;
+    font-style: normal;
+    font-weight: 500;
+}
+
+.illustration {
+    display: block;
+    margin: 1.5rem auto;
+    max-width: 150px;
+    height: auto;
+    border-radius: 15px;
+    border: 6px solid var(--color-white);
+    box-shadow: 0 6px 12px var(--shadow-strong);
+    transform: rotate(5deg);
+    transition: transform 0.3s ease;
+}
+
+.illustration:hover {
+    transform: rotate(-5deg) scale(1.1);
+}
+
+/* --- Calculator Styles --- */
+.calculator {
+    background: #f2f2f2;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 8px 16px var(--shadow-strong);
+}
+
+.display {
+    background: var(--color-white);
+    border-radius: 12px;
+    padding: 1rem;
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    text-align: right;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+    border: 3px solid var(--color-blue);
+    overflow-x: auto;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem;
+}
+
+.btn-calc {
+    font-family: var(--font-primary);
+    font-size: 1.8rem;
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px var(--shadow-strong);
+}
+
+.btn-calc:active {
+    transform: translateY(4px);
+    box-shadow: 0 0 var(--shadow-strong);
+}
+
+.btn-calc.operator {
+    background-color: var(--color-orange);
+    color: var(--color-white);
+}
+
+.btn-calc.clear {
+    background-color: var(--color-red);
+    color: var(--color-white);
+}
+
+.btn-calc.equals {
+    background-color: var(--color-green);
+    color: var(--color-white);
+    grid-column: span 4;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 2.5rem;
+    background-color: var(--color-green);
+    color: var(--color-white);
+    margin-top: 2.5rem;
+    font-family: var(--font-primary);
+    font-size: 1.2rem;
+    border-top: 8px solid var(--color-yellow);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.8rem;
+    }
+
+    .nav-links {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        background: var(--color-blue);
+        flex-direction: column;
+        justify-content: center; /* Center links vertically */
+        align-items: center;
+        width: 100%;
+        transform: translateX(100%);
+        transition: transform 0.5s cubic-bezier(0.77, 0, 0.18, 1);
+        gap: 2rem;
+    }
+
+    .nav-links.active {
+        transform: translateX(0);
+    }
+    
+    .nav-links a {
+        font-size: 1.5rem; /* Bigger text on mobile nav */
+        color: var(--color-white);
+        border-color: var(--color-yellow);
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+        background-color: var(--color-yellow);
+        color: var(--color-text);
+    }
+
+    .burger {
+        display: block;
+        position: fixed; /* Keep burger visible */
+        top: 15px;
+        right: 15px;
+        z-index: 1001; /* Above nav links */
+    }
+
+    .toggle .line1 {
+        transform: rotate(-45deg) translate(-8px, 8px);
+        background-color: var(--color-white);
+    }
+
+    .toggle .line2 {
+        opacity: 0;
+    }
+
+    .toggle .line3 {
+        transform: rotate(45deg) translate(-8px, -8px);
+        background-color: var(--color-white);
+    }
+
+    h2 { font-size: 2.2rem; }
+    h3 { font-size: 1.8rem; }
+
+    .btn-calc { font-size: 1.5rem; padding: 1rem; }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 16px;
+    }
+
+    .navbar {
+        padding: 1rem 1.5rem;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+
+    .display {
+        font-size: 2rem;
+    }
+
+    .btn-calc {
+        font-size: 1.2rem;
+        padding: 0.8rem;
+    }
+}
